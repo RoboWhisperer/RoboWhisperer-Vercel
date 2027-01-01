@@ -1,0 +1,120 @@
+@font-face{font-family:Instrument;src:url(serif.woff2);font-style:italic;font-display:swap}
+.studies .chooser{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 24px;padding:18px;border-bottom:1px solid var(--edge)}
+.chooser button,.study .full{padding:8px;color:var(--muted);font-size:15px}
+.chooser button[aria-pressed=true]{color:white;box-shadow:0 2px var(--accent)}
+.study .full{display:block;width:fit-content;margin:18px auto 36px}
+.study .full:hover,.chooser button:hover{color:white}
+.ending{position:relative;isolation:isolate;overflow:hidden;--soft:#b2b1c6}
+.ending #contact:before{display:none}
+.ending #contact{padding:88px 0}
+.ending .contact-wrap{display:grid;justify-items:start;text-align:left;align-items:start;gap:26px}
+.ending .contact-wrap h2{margin:0;font-size:clamp(56px,7.6vw,110px);font-weight:490;line-height:1.08;letter-spacing:-.065em}
+.ending .contact-sub{color:var(--soft);font-size:17px;line-height:1.55}
+.ending .mail{display:flex;gap:16px;align-items:center;max-width:100%}
+.ending .contact-email{margin:0;font-size:clamp(24px,3vw,46px);line-height:1.25;letter-spacing:-.047em}
+.ending .copy{margin:0;padding:9px;color:var(--soft);font-size:14px;white-space:nowrap}
+.ending .copy:hover{color:inherit}
+.ending .social-links{margin:0;gap:26px;justify-content:start}
+.ending .social-link{margin:0;padding:0;min-height:36px;font-size:15px;font-weight:450;gap:4px}
+.ending .social-link svg{width:14px;color:var(--soft)}
+.ending footer{height:96px;color:var(--soft);font-size:14px}
+.ending footer a{width:46px;height:46px}
+.ending footer a:hover{color:var(--bg)}
+/* The same light as the opening horizon, seen from above. */
+.f1 #contact{padding:94px 0 198px}
+.f1 .contact-wrap{justify-items:center;text-align:center;gap:20px}
+.f1 .contact-wrap h2{font-size:19px;letter-spacing:-.02em;color:#c6baff}
+.f1 .contact-email{font-size:min(6.3vw,90px);letter-spacing:-.065em}
+.f1 .mail{display:contents}
+.f1 .copy{order:1}
+.f1 .social-links{order:2}
+.f1 .rim{position:absolute;pointer-events:none;z-index:-1;left:50%;transform:translateX(-50%);bottom:0;width:max(190vw,1500px);aspect-ratio:1;border-radius:50%;translate:0 calc(100% - 116px);background:var(--bg);box-shadow:0 -2px 3px #fff,0 -5px 11px #9eb2ff,0 -12px 27px #763aff,0 -35px 110px #4621bc}
+.f1 footer{border:none}
+/* A low-contrast wordmark with a brighter, pointer-following second layer. */
+.f2 #contact{padding:78px 0 32px}
+.f2 .contact-wrap{grid-template-columns:1fr auto;align-items:center;gap:18px 32px}
+.f2 .contact-wrap h2{font-size:23px;letter-spacing:-.03em;color:var(--soft)}
+.f2 .mail{grid-column:1;grid-row:2}
+.f2 .contact-sub{grid-column:1;grid-row:3}
+.f2 .social-links{grid-column:2;grid-row:1/4;display:grid;gap:4px}
+.f2 .social-link{justify-content:space-between;gap:48px}
+.wordmark{grid-column:1/-1;font-size:min(12.7vw,169px);font-weight:540;letter-spacing:-.038em;line-height:1.14;color:#575575;position:relative;margin:32px 0 0 -0.045em}
+.wordmark:after{content:attr(data-title);position:absolute;inset:0;color:#e2ddff;mask-image:radial-gradient(circle clamp(180px,30vw,420px) at var(--mx,38%) var(--my,52%),black 9%,transparent 100%)}
+/* A cropped crescent on the right. */
+.f3 #contact{padding:128px 0}
+.f3 .contact-sub,.f4 .contact-sub,.f5 .contact-sub{grid-row:2}
+.f3 .mail{flex-direction:column;align-items:start;gap:6px}
+.f3 .copy{padding-left:0}
+.f3 .contact-email{color:#c1acff}
+.orbital{position:absolute;z-index:-1;top:50%;left:74%;translate:0 -50%;width:max(46vw,550px);aspect-ratio:1;border-radius:50%;background:radial-gradient(at 100% 50%,#090819 55%,#2f2067 90%,#ddceff);box-shadow:-2px 0 3px #fff,-8px 0 18px #9e8aff,-35px 0 95px #5625ef,-70px 0 150px #302e9b}
+.f3 footer a,.f4 footer a{position:relative;isolation:isolate;background:none;border:none;width:60px;height:60px}
+:is(.f3,.f4) footer a:before{content:'';position:absolute;inset:0;z-index:-1;border:1px solid currentColor;border-radius:50%;background:linear-gradient(0deg,#b7aaff 50%,transparent 50%);background-size:100% 202%;transition:background-position .26s}
+:is(.f3,.f4) footer a:is(:hover,:focus-visible):before{background-position:0 100%;border-color:transparent}
+:is(.f3,.f4) footer a:before,:is(.f3,.f4) footer svg{translate:var(--dx,0) var(--dy,0);transition:translate .2s ease-out,background-position .26s}
+/* Inverted editorial close. */
+.f4{background:#dedaff;color:#16102b;--soft:#484160;--accent:#4f2ea6;--edge:#18143344}
+.f4 #contact{padding:110px 0}
+.f4 .contact-wrap{grid-template-columns:53% 1fr;align-items:center;gap:16px}
+.f4 .contact-wrap h2{grid-row:1/5;font-size:min(10.6vw,152px);line-height:.94}
+.f4 h2 em{display:block;font:italic 1.19em/.95 Instrument,Georgia,serif;letter-spacing:-.03em;color:#5a3acf}
+.f4 .contact-sub{grid-column:2;grid-row:1}
+.f4 .mail{display:contents}
+.f4 .contact-email{font-size:min(2.55vw,37px)}
+.f4 .copy{padding-left:0}
+.f4 .social-links{margin-top:14px}
+/* Short sign-off */
+.f5 #contact{border-top:1px solid var(--edge);padding:54px 0}
+.f5 .contact-wrap{grid-template-columns:1fr 1fr;gap:16px 32px}
+.f5 .contact-wrap h2{display:flex;align-items:center;gap:18px;font-size:36px;letter-spacing:-.05em}
+.f5 h2 svg{color:var(--accent);overflow:visible}
+.f5 .mail{grid-column:2;grid-row:1;justify-self:end}
+.f5 .contact-email{font-size:min(2.2vw,32px)}
+.f5 .social-links{justify-self:end}
+.f5 .contact-sub{font-size:15px}
+@media(max-width:900px){
+ .ending .contact-sub br{display:none}
+ .ending .mail{gap:6px}
+ .f2 .social-link{gap:14px}
+ .f5 .contact-sub{max-width:440px}
+}
+@media(max-width:760px){
+ .studies .chooser{gap:6px}
+ .chooser button{font-size:13px}
+ .ending #contact{padding:64px 0}
+ .ending .contact-wrap{display:flex;flex-direction:column;align-items:start;gap:20px}
+ .ending .contact-wrap h2{font-size:14vw}
+ .ending .contact-sub{font-size:15px;max-width:440px}
+ .ending .mail{display:contents}
+ .ending .contact-email{font-size:min(6.8vw,37px);overflow-wrap:anywhere}
+ .ending .copy{padding:6px 0;margin:-10px 0 0}
+ .ending .social-links{display:flex;flex-direction:row;flex-wrap:wrap;gap:14px}
+ .ending .social-link{font-size:14px;gap:3px}
+ .ending footer{font-size:11px;gap:8px;height:82px}
+ .ending footer a{width:38px;height:38px;flex:none}
+ .f1 #contact{padding:60px 0 145px}
+ .f1 .contact-wrap{align-items:center}
+ .f1 .contact-wrap h2,.f2 .contact-wrap h2{font-size:19px}
+ .f1 .rim{width:210vw;translate:0 calc(100% - 70px)}
+ .wordmark{margin-top:8px}
+ .f3 #contact{padding:190px 0 54px}
+ .orbital{width:120vw;top:140px;left:62%;translate:-50% -100%;box-shadow:0 2px 3px #fff,0 5px 15px #9490ff,0 24px 76px #5625ef}
+ :is(.f3,.f4,.f5) .contact-sub{order:1}
+ :is(.f3,.f4,.f5) .contact-email{order:2}
+ :is(.f3,.f4,.f5) .copy{order:3}
+ :is(.f3,.f4,.f5) .social-links{order:4}
+ .f4 .contact-wrap h2{font-size:16vw}
+ .f4 h2 em{display:inline}
+ .f5 .contact-wrap h2{font-size:30px}
+ .f5 #contact{padding:38px 0}
+}
+
+/* Let light fall behind the bottom bar without clipping at the contact boundary. */
+.f1 #contact,.f3 #contact{overflow:visible}
+.f1 footer,.f3 footer{position:relative}
+.f1 .rim{width:max(270vw,1800px)}
+.f3 .orbital{width:clamp(520px,42vw,620px);left:max(72%,100% - 350px)}
+@media(max-width:760px){
+ .f1 .rim{width:250vw;translate:0 calc(100% - 80px)}
+ .f3 #contact{overflow:hidden}
+ .f3 .orbital{width:120vw;left:62%}
+}
